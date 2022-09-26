@@ -1,1 +1,1 @@
-Special Thanks for https://flags.lewistehminerz.dev/
+Special Thanks to https://flags.lewistehminerz.dev/ for the information // I just update it
