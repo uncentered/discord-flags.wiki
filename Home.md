@@ -1,1 +1,1 @@
-Welcome to the discord-flags wiki!
+# Welcome to the discord-flags wiki!
