@@ -30,9 +30,9 @@
 ***
 
 
-* Name: 
-* Number: 
-* Description: 
+* Name: VerifiedBot
+* Number: 65536 (1 << 16)
+* Description: The user is a verified bot.
 
 
 ***
